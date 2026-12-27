@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0-unofficial.2
+
+- Switched JEI breed subtype registration to the current subtype data API while retaining legacy string identifiers.
+
 ## 1.1.0-unofficial.1
 
 - Ported the JEI dragon-breed subtype integration to NeoForge 1.21.1.
