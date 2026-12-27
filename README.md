@@ -30,4 +30,4 @@ Port source: https://github.com/JustHari01/Dragon-Mounts-Patches-1.21.1-NeoForge
 
 ## AI assistance
 
-AI assistance was used to adapt the JEI subtype integration to NeoForge 1.21.1, create the project icon, and review the release materials.
+The project icon was generated with AI. AI assistance was also used to adapt the JEI subtype integration to NeoForge 1.21.1 and review the release materials.
