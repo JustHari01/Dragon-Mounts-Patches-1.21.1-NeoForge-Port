@@ -1,0 +1,70 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.152'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+sourceSets.main.resources.srcDir('src/generated/resources')
+
+repositories {
+    maven {
+        name = 'CurseMaven'
+        url = 'https://cursemaven.com'
+    }
+    maven {
+        name = 'BlameJared'
+        url = 'https://maven.blamejared.com'
+    }
+}
+
+neoForge {
+    version = project.neo_version
+
+    runs {
+        client {
+            client()
+            gameDirectory = project.file('run/client')
+        }
+
+        server {
+            server()
+            programArgument '--nogui'
+            gameDirectory = project.file('run/server')
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+configurations {
+    runtimeClasspath.extendsFrom localRuntime
+}
+
+dependencies {
+    compileOnly("curse.maven:dragon-mounts-legacy-neoforge-port-1689963:8851665") {
+        transitive = false
+    }
+    localRuntime("curse.maven:dragon-mounts-legacy-neoforge-port-1689963:8851665") {
+        transitive = false
+    }
+
+    compileOnly("mezz.jei:jei-1.21.1-common-api:${jei_version}")
+    compileOnly("mezz.jei:jei-1.21.1-neoforge-api:${jei_version}")
+    localRuntime("mezz.jei:jei-1.21.1-neoforge:${jei_version}")
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

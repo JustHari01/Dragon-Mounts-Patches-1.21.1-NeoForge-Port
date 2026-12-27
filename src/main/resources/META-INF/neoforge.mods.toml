@@ -1,0 +1,44 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+displayURL="https://github.com/JustHari01/Dragon-Mounts-Patches-1.21.1-NeoForge-Port"
+issueTrackerURL="https://github.com/JustHari01/Dragon-Mounts-Patches-1.21.1-NeoForge-Port/issues"
+
+[[mods]]
+modId="dragon_mounts_patches"
+version="${file.jarVersion}"
+displayName="Dragon Mounts Patches (UNOFFICIAL)"
+logoFile="icon.png"
+authors="JustHari01, MuonR"
+displayTest="IGNORE_SERVER_VERSION"
+description='''
+An unofficial NeoForge 1.21.1 port of the JEI dragon-breed subtype patch from Dragon Mounts Patches.
+'''
+
+[[dependencies.dragon_mounts_patches]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.269,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.dragon_mounts_patches]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.dragon_mounts_patches]]
+modId="dragonmounts"
+type="required"
+versionRange="[1.2.5-beta-neoforge.1,)"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.dragon_mounts_patches]]
+modId="jei"
+type="required"
+versionRange="[19.76.1,)"
+ordering="AFTER"
+side="CLIENT"

@@ -1,0 +1,10 @@
+.gradle/
+build/
+run/
+run-data/
+reference/
+release/
+*.log
+*.jar
+*.zip
+*.tmp
